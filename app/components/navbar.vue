@@ -1,12 +1,12 @@
 <script setup lang="ts">
-import { useThemeStore } from '#imports';
+import { useThemeStore } from "#imports";
 
 const themeStore = useThemeStore();
 </script>
 
 <template>
   <nav
-    class="sticky top-0 flex justify-between items-center py-3 px-6 w-full border-b border-border bg-background"
+    class="sticky top-0 z-30 flex h-(--navbar-h) w-full items-center justify-between border-b border-border bg-background px-6"
   >
     <NuxtLink :to="'/'">
       <logo width="120" />
@@ -18,7 +18,6 @@ const themeStore = useThemeStore();
     </ul> -->
 
     <div class="flex gap-2">
-
       <button
         aria-label="Toggle theme"
         class="cursor-pointer text-muted-foreground hover:text-primary transition-colors"
@@ -29,7 +28,7 @@ const themeStore = useThemeStore();
         <!-- shown in dark mode -->
         <Icon name="lucide:sun" size="22" class="hidden dark:block" />
       </button>
-  
+
       <a href="https://github.com/yusuf-codes10/ichikax-core" target="_blank">
         <Icon
           name="lucide:github"

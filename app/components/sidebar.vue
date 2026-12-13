@@ -41,7 +41,7 @@ watch(
 
 <template>
   <aside
-    class="fixed inset-y-0 left-0 z-40 w-72 max-w-[85vw] overflow-y-auto border-r border-border bg-background px-4 py-6 transition-transform duration-200 ease-out lg:sticky lg:inset-y-auto lg:top-13.25 lg:z-auto lg:h-[calc(100vh-3.3125rem)] lg:w-64 lg:max-w-none lg:shrink-0 lg:translate-x-0"
+    class="fixed inset-y-0 left-0 z-40 w-72 max-w-[85vw] overflow-y-auto border-r border-border bg-background px-4 py-6 transition-transform duration-200 ease-out lg:sticky lg:inset-y-auto lg:top-(--navbar-h) lg:z-auto lg:h-[calc(100vh-var(--navbar-h))] lg:w-64 lg:max-w-none lg:shrink-0 lg:translate-x-0"
     :class="open ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'"
   >
     <!-- Drawer header, mobile only -->

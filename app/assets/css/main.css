@@ -71,6 +71,7 @@
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
   --radius: 0.5rem;
+  --navbar-h: 5rem;
 }
 
 .dark {
