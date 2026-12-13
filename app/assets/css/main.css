@@ -115,10 +115,10 @@
 
 
 /* ═══════════════════════════════════════════════════════
-   ClaireX Docs — Prose Styling
+   Ichika Docs — Prose Styling
    ═══════════════════════════════════════════════════════ */
 
-.claire-prose {
+.ichika-prose {
   color: var(--foreground);
   font-family: var(--font-sans);
   line-height: 1.75;
@@ -127,7 +127,7 @@
 
 /* ─── Headings ─── */
 
-.claire-prose h1 {
+.ichika-prose h1 {
   font-family: var(--font-heading);
   font-size: 2.25rem;
   font-weight: 700;
@@ -140,7 +140,7 @@
   padding-bottom: 0.75rem;
 }
 
-.claire-prose h2 {
+.ichika-prose h2 {
   font-family: var(--font-heading);
   font-size: 1.5rem;
   font-weight: 600;
@@ -151,7 +151,7 @@
   letter-spacing: -0.01em;
 }
 
-.claire-prose h3 {
+.ichika-prose h3 {
   font-family: var(--font-heading);
   font-size: 1.25rem;
   font-weight: 600;
@@ -161,7 +161,7 @@
   line-height: 1.4;
 }
 
-.claire-prose h4 {
+.ichika-prose h4 {
   font-family: var(--font-heading);
   font-size: 1.1rem;
   font-weight: 600;
@@ -172,24 +172,24 @@
 
 /* ─── Paragraphs & text ─── */
 
-.claire-prose p {
+.ichika-prose p {
   margin-top: 0;
   margin-bottom: 1.25rem;
   color: var(--foreground);
 }
 
-.claire-prose strong {
+.ichika-prose strong {
   font-weight: 600;
   color: var(--foreground);
 }
 
-.claire-prose em {
+.ichika-prose em {
   font-style: italic;
 }
 
 /* ─── Links ─── */
 
-.claire-prose a {
+.ichika-prose a {
   color: var(--primary);
   font-weight: 500;
   text-decoration: underline;
@@ -198,14 +198,14 @@
   transition: color 0.15s, text-decoration-color 0.15s;
 }
 
-.claire-prose a:hover {
+.ichika-prose a:hover {
   color: var(--primary-hover);
   text-decoration-color: var(--primary);
 }
 
 /* ─── Inline code ─── */
 
-.claire-prose :not(pre) > code {
+.ichika-prose :not(pre) > code {
   font-family: var(--font-mono);
   font-size: 0.875em;
   font-weight: 500;
@@ -218,7 +218,7 @@
 
 /* ─── Code blocks ─── */
 
-.claire-prose pre {
+.ichika-prose pre {
   font-family: var(--font-mono);
   font-size: 0.875rem;
   line-height: 1.7;
@@ -231,7 +231,7 @@
   overflow-x: auto;
 }
 
-.claire-prose pre code {
+.ichika-prose pre code {
   font-family: inherit;
   font-size: inherit;
   color: var(--foreground);
@@ -243,32 +243,32 @@
 
 /* ─── Lists ─── */
 
-.claire-prose ul {
+.ichika-prose ul {
   list-style-type: disc;
   padding-left: 1.5rem;
   margin-top: 0.75rem;
   margin-bottom: 1.25rem;
 }
 
-.claire-prose ol {
+.ichika-prose ol {
   list-style-type: decimal;
   padding-left: 1.5rem;
   margin-top: 0.75rem;
   margin-bottom: 1.25rem;
 }
 
-.claire-prose li {
+.ichika-prose li {
   margin-bottom: 0.5rem;
   color: var(--foreground);
 }
 
-.claire-prose li::marker {
+.ichika-prose li::marker {
   color: var(--primary);
 }
 
 /* ─── Tables ─── */
 
-.claire-prose table {
+.ichika-prose table {
   width: 100%;
   border-collapse: collapse;
   margin-top: 1.5rem;
@@ -276,7 +276,7 @@
   font-size: 0.875rem;
 }
 
-.claire-prose th {
+.ichika-prose th {
   font-family: var(--font-heading);
   font-weight: 600;
   text-align: left;
@@ -286,19 +286,19 @@
   border-bottom: 2px solid var(--border);
 }
 
-.claire-prose td {
+.ichika-prose td {
   padding: 0.75rem 1rem;
   border-bottom: 1px solid var(--border);
   color: var(--foreground);
 }
 
-.claire-prose tr:last-child td {
+.ichika-prose tr:last-child td {
   border-bottom: none;
 }
 
 /* ─── Blockquotes ─── */
 
-.claire-prose blockquote {
+.ichika-prose blockquote {
   border-left: 3px solid var(--primary);
   background: var(--muted);
   padding: 1rem 1.25rem;
@@ -306,7 +306,7 @@
   border-radius: 0 var(--radius) var(--radius) 0;
 }
 
-.claire-prose blockquote p {
+.ichika-prose blockquote p {
   color: var(--muted-foreground);
   margin-bottom: 0;
   font-style: italic;
@@ -314,7 +314,7 @@
 
 /* ─── Horizontal rules ─── */
 
-.claire-prose hr {
+.ichika-prose hr {
   border: none;
   border-top: 1px solid var(--border);
   margin: 2.5rem 0;
@@ -322,23 +322,23 @@
 
 /* ─── Dark mode overrides ─── */
 
-.dark .claire-prose pre {
+.dark .ichika-prose pre {
   background: var(--card);
   border-color: var(--border);
 }
 
-.dark .claire-prose :not(pre) > code {
+.dark .ichika-prose :not(pre) > code {
   background: var(--accent);
   border-color: var(--border);
   color: var(--accent-foreground);
 }
 
-.dark .claire-prose blockquote {
+.dark .ichika-prose blockquote {
   background: var(--muted);
   border-left-color: var(--primary);
 }
 
-.dark .claire-prose th {
+.dark .ichika-prose th {
   background: var(--muted);
 }
 
@@ -346,32 +346,32 @@
 /* ─── Small screens ─── */
 
 @media (max-width: 640px) {
-  .claire-prose {
+  .ichika-prose {
     font-size: 0.9375rem;
   }
 
-  .claire-prose h1 {
+  .ichika-prose h1 {
     font-size: 1.75rem;
     margin-bottom: 1.25rem;
   }
 
-  .claire-prose h2 {
+  .ichika-prose h2 {
     font-size: 1.3125rem;
     margin-top: 2rem;
   }
 
-  .claire-prose h3 {
+  .ichika-prose h3 {
     font-size: 1.125rem;
     margin-top: 1.5rem;
   }
 
-  .claire-prose pre {
+  .ichika-prose pre {
     padding: 1rem;
     font-size: 0.8125rem;
   }
 
   /* Tables scroll on their own instead of widening the page */
-  .claire-prose table {
+  .ichika-prose table {
     display: block;
     overflow-x: auto;
     white-space: nowrap;

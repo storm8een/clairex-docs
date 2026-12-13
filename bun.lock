@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "clairex-docs",
+      "name": "ichikax-docs",
       "dependencies": {
         "@nuxt/content": "^3.15.2",
         "@nuxt/ui": "4.10.0",

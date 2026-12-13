@@ -8,7 +8,7 @@ type Feature = {
 const features: Feature[] = [
   {
     icon: '🔑',
-    title: 'ClaireKey Architecture',
+    title: 'ichikaKey Architecture',
     description: 'One class per resource. Routes, handlers, and scoped middleware — all self-contained. No fat route files, no scattered controllers. Unlock and go.',
   },
   {
@@ -19,7 +19,7 @@ const features: Feature[] = [
   {
     icon: '🛡️',
     title: 'Built-in Validation',
-    description: 'No Zod. No Yup. ClaireValidator validates at runtime and gives you typed data. Extend, define rules, attach as middleware. Three steps to type safety.',
+    description: 'No Zod. No Yup. ichikaValidator validates at runtime and gives you typed data. Extend, define rules, attach as middleware. Three steps to type safety.',
   },
   {
     icon: '⚡',

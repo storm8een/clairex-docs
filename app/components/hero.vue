@@ -19,7 +19,7 @@
         <NuxtLink to="/docs/getting-started/introduction" class="px-5 py-2.5 rounded-md bg-primary text-primary-foreground text-sm font-medium hover:bg-primary-hover transition-colors">
           Get Started
         </NuxtLink>
-        <a href="https://github.com/yusuf-codes10/clairex-core" target="_blank" class="px-5 py-2.5 rounded-md border border-border text-foreground text-sm font-medium hover:bg-accent transition-colors">
+        <a href="https://github.com/yusuf-codes10/ichikax-core" target="_blank" class="px-5 py-2.5 rounded-md border border-border text-foreground text-sm font-medium hover:bg-accent transition-colors">
           View on GitHub
         </a>
       </div>
@@ -27,7 +27,7 @@
 
     <!-- image -->
     <div class="hidden lg:block shrink-0">
-      <img src="/images/example.png" alt="ClaireX code example" class="w-120 h-auto rounded-lg shadow-lg border border-border">
+      <img src="/images/example.png" alt="ichikaX code example" class="w-120 h-auto rounded-lg shadow-lg border border-border">
     </div>
   </div>
 </template>

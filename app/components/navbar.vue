@@ -30,7 +30,7 @@ const themeStore = useThemeStore();
         <Icon name="lucide:sun" size="22" class="hidden dark:block" />
       </button>
   
-      <a href="https://github.com/yusuf-codes10/clairex-core" target="_blank">
+      <a href="https://github.com/yusuf-codes10/ichikax-core" target="_blank">
         <Icon
           name="lucide:github"
           size="22"
