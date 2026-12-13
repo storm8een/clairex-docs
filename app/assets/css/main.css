@@ -24,31 +24,31 @@
 
 :root {
   /* Backgrounds */
-  --background: #F8F6F3; /* Off-white */
-  --foreground: #1F2937; /* Charcoal */
+  --background: #FBF5EC; /* Cream, lightened */
+  --foreground: #2E1A1E; /* Deep maroon-brown */
 
   /* Brand */
-  --primary: #722F37; /* Wine */
-  --primary-foreground: #F8F6F3;
-  --primary-hover: #5E262D;
+  --primary: #742834; /* Maroon */
+  --primary-foreground: #FBF5EC;
+  --primary-hover: #5C1F29;
 
   /* Surfaces */
-  --card: #FCFBFA;
-  --card-foreground: #1F2937;
-  --muted: #F1ECE8;
-  --muted-foreground: #6B7280;
+  --card: #FFFBF6;
+  --card-foreground: #2E1A1E;
+  --muted: #F3E8DB;
+  --muted-foreground: #7A5C60;
 
   /* Borders & inputs */
-  --border: #DDD6D0;
-  --input: #E8E2DD;
-  --ring: #722F37;
+  --border: #E6D3C8;
+  --input: #EBDDD2;
+  --ring: #DC4C68; /* Hot pink focus ring */
 
   /* Accents */
-  --accent: #EFE4E6;
-  --accent-foreground: #722F37;
+  --accent: #F7DDD8; /* Pale pink tint */
+  --accent-foreground: #742834;
 
   /* Destructive */
-  --destructive: #DC2626;
+  --destructive: #B91C1C; /* Deeper red, so it doesn't read as the brand pink */
   --destructive-foreground: #FFFFFF;
 
   /* Typography */
@@ -61,34 +61,33 @@
 
 .dark {
   /* Backgrounds */
-  --background: #121212;
-  --foreground: #F8F6F3;
+  --background: #1C1013; /* Near-black maroon */
+  --foreground: #F8F0E4; /* Cream */
 
   /* Brand */
-  --primary: #8C3D47; /* Slightly brighter wine */
-  --primary-foreground: #F8F6F3;
-  --primary-hover: #A14B56;
+  --primary: #DC4C68; /* Hot pink */
+  --primary-foreground: #1C1013; /* Dark text, since cream on pink is low contrast */
+  --primary-hover: #E96A82;
 
   /* Surfaces */
-  --card: #1B1B1B;
-  --card-foreground: #F8F6F3;
-  --muted: #252525;
-  --muted-foreground: #A1A1AA;
+  --card: #271519;
+  --card-foreground: #F8F0E4;
+  --muted: #321C21;
+  --muted-foreground: #BFA0A3;
 
   /* Borders & inputs */
-  --border: #343434;
-  --input: #2A2A2A;
-  --ring: #8C3D47;
+  --border: #43262C;
+  --input: #381F25;
+  --ring: #DC4C68;
 
   /* Accents */
-  --accent: #2A1A1D;
-  --accent-foreground: #E8D4D7;
+  --accent: #3A1E25;
+  --accent-foreground: #F0C0B8; /* Pale pink */
 
   /* Destructive */
   --destructive: #EF4444;
   --destructive-foreground: #FFFFFF;
 }
-
 /* Scrollbar - Webkit (Chrome, Safari, Edge) */
 ::-webkit-scrollbar {
   width: 8px;
