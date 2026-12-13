@@ -260,7 +260,7 @@
 /* ─── Code blocks ─── */
 
 .ichika-prose pre {
-  position: relative;
+  /* position: relative; */
   font-family: var(--font-mono);
   font-size: 0.875rem;
   line-height: 1.7;
