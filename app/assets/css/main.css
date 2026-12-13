@@ -369,17 +369,6 @@
 }
 
 /* ─── Dark mode overrides ─── */
-
-.dark .ichika-prose pre {
-  background: var(--card);
-  border-color: var(--border);
-}
-
-.dark .ichika-prose blockquote {
-  background: var(--muted);
-  border-left-color: var(--primary);
-}
-
 .dark .ichika-prose th {
   background: var(--muted);
 }
@@ -408,7 +397,7 @@
   }
 
   .ichika-prose pre {
-    padding: 1rem;
+    padding: 2.5rem 1rem 1rem;
     font-size: 0.8125rem;
   }
 
