@@ -20,17 +20,28 @@
   --color-accent-foreground: var(--accent-foreground);
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary-hover: var(--secondary-hover);
 }
 
 :root {
   /* Backgrounds */
-  --background: #FBF5EC; /* Cream, lightened */
-  --foreground: #2E1A1E; /* Deep maroon-brown */
+  --background: #FBF5EC;
+  /* Cream, lightened */
+  --foreground: #2E1A1E;
+  /* Deep maroon-brown */
 
   /* Brand */
-  --primary: #742834; /* Maroon */
+  --primary: #742834;
+  /* Maroon */
   --primary-foreground: #FBF5EC;
   --primary-hover: #5C1F29;
+
+  /* Secondary: hot pink */
+  --secondary: #DC4C68;
+  --secondary-foreground: #FFFFFF;
+  --secondary-hover: #C93E5A;
 
   /* Surfaces */
   --card: #FFFBF6;
@@ -41,14 +52,16 @@
   /* Borders & inputs */
   --border: #E6D3C8;
   --input: #EBDDD2;
-  --ring: #DC4C68; /* Hot pink focus ring */
+  --ring: #DC4C68;
+  /* Hot pink focus ring */
 
   /* Accents */
-  --accent: #F7DDD8; /* Pale pink tint */
+  --accent: #F7DDD8;
+  /* Pale pink tint */
   --accent-foreground: #742834;
 
   /* Destructive */
-  --destructive: #B91C1C; /* Deeper red, so it doesn't read as the brand pink */
+  --destructive: #B91C1C;
   --destructive-foreground: #FFFFFF;
 
   /* Typography */
@@ -61,13 +74,20 @@
 
 .dark {
   /* Backgrounds */
-  --background: #1C1013; /* Near-black maroon */
-  --foreground: #F8F0E4; /* Cream */
+  --background: #1C1013;
+  /* Near-black maroon */
+  --foreground: #F8F0E4;
+  /* Cream */
 
-  /* Brand */
-  --primary: #DC4C68; /* Hot pink */
-  --primary-foreground: #1C1013; /* Dark text, since cream on pink is low contrast */
-  --primary-hover: #E96A82;
+  /* Brand: lighter maroon so it stays visible on dark */
+  --primary: #B93F5A;
+  --primary-foreground: #F8F0E4;
+  --primary-hover: #CC566F;
+
+  /* Secondary: hot pink */
+  --secondary: #DC4C68;
+  --secondary-foreground: #FFFFFF;
+  --secondary-hover: #E96A82;
 
   /* Surfaces */
   --card: #271519;
@@ -82,36 +102,30 @@
 
   /* Accents */
   --accent: #3A1E25;
-  --accent-foreground: #F0C0B8; /* Pale pink */
+  --accent-foreground: #F0C0B8;
+  /* Pale pink */
 
   /* Destructive */
   --destructive: #EF4444;
   --destructive-foreground: #FFFFFF;
 }
+
 /* Scrollbar - Webkit (Chrome, Safari, Edge) */
-::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--background);
-}
-
 ::-webkit-scrollbar-thumb {
-  background: #722F37;
+  background: var(--primary);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #5E262D;
+  background: var(--secondary);
 }
 
 /* Scrollbar - Firefox */
 * {
   scrollbar-width: thin;
-  scrollbar-color: #722F37 var(--background);
+  scrollbar-color: var(--primary) var(--background);
 }
+
 
 
 /* ═══════════════════════════════════════════════════════
@@ -136,7 +150,8 @@
   margin-bottom: 1.5rem;
   line-height: 1.2;
   letter-spacing: -0.02em;
-  border-bottom: 2px solid var(--border);
+  border-bottom: 2px solid var(--accent);
+
   padding-bottom: 0.75rem;
 }
 
@@ -199,13 +214,13 @@
 }
 
 .ichika-prose a:hover {
-  color: var(--primary-hover);
-  text-decoration-color: var(--primary);
+  color: var(--secondary);
+  text-decoration-color: var(--secondary);
 }
 
 /* ─── Inline code ─── */
 
-.ichika-prose :not(pre) > code {
+.ichika-prose :not(pre)>code {
   font-family: var(--font-mono);
   font-size: 0.875em;
   font-weight: 500;
@@ -263,7 +278,7 @@
 }
 
 .ichika-prose li::marker {
-  color: var(--primary);
+  color: var(--foreground);
 }
 
 /* ─── Tables ─── */
@@ -299,7 +314,8 @@
 /* ─── Blockquotes ─── */
 
 .ichika-prose blockquote {
-  border-left: 3px solid var(--primary);
+  border-left: 3px solid var(--secondary);
+
   background: var(--muted);
   padding: 1rem 1.25rem;
   margin: 1.5rem 0;
@@ -327,7 +343,7 @@
   border-color: var(--border);
 }
 
-.dark .ichika-prose :not(pre) > code {
+.dark .ichika-prose :not(pre)>code {
   background: var(--accent);
   border-color: var(--border);
   color: var(--accent-foreground);
