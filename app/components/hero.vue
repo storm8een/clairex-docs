@@ -6,7 +6,7 @@
     <!-- headline -->
     <div class="flex flex-col gap-5 sm:gap-6 max-w-lg">
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground leading-tight">
-        <span class="text-primary">ClaireX</span><br />
+        <span class="text-primary">Ichika</span><br />
         The class-based web framework for Bun.
       </h1>
       <p class="text-lg text-muted-foreground leading-relaxed">
