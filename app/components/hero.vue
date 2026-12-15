@@ -37,7 +37,7 @@
 
     <!-- image -->
     <!-- ! change to the div -->
-    <div class="ichika-prose hidden lg:block">
+    <div class="ichika-prose block w-full md:min-w-0 flex-1">
       <pre><code>new Ichika(3000)
   .listen();</code></pre>
     </div>
