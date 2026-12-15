@@ -1,8 +1,6 @@
 <script setup lang="ts">
-
-
 const { data: snippet } = await useAsyncData('snippet-server-listen', () =>
-  queryCollection('content').path('/snippets/quickstart').first()
+  queryCollection('snippets').path('/snippets/quickstart').first()
 )
 </script>
 
