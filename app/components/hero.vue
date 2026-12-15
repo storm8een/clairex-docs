@@ -45,7 +45,7 @@ const { data: snippet } = await useAsyncData('snippet-server-listen', () =>
       <pre><code><span style="color: var(--secondary)">new</span> <span style="color: var(--foreground)">Ichika</span>(<span style="color: #F0C0B8">3000</span>)
   .<span style="color: var(--primary);">listen</span>();</code></pre>
     </div> -->
-    <div v-if="snippet" class="ichika-prose">
+    <div v-if="snippet" class="ichika-prose w-full">
     <ContentRenderer :value="snippet" />
   </div>
     <!-- <div class="hidden lg:block shrink-0">
