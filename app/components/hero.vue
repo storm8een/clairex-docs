@@ -1,4 +1,10 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+
+
+const { data: snippet } = await useAsyncData('snippet-server-listen', () =>
+  queryCollection('content').path('/snippets/quickstart').first()
+)
+</script>
 
 <template>
   <div
@@ -37,10 +43,13 @@
 
     <!-- image -->
     <!-- ! change to the div -->
-    <div class="ichika-prose block w-full md:min-w-0 flex-1">
-      <pre><code>new Ichika(3000)
-  .listen();</code></pre>
-    </div>
+    <!-- <div class="ichika-prose block w-full min-w-0 flex-1">
+      <pre><code><span style="color: var(--secondary)">new</span> <span style="color: var(--foreground)">Ichika</span>(<span style="color: #F0C0B8">3000</span>)
+  .<span style="color: var(--primary);">listen</span>();</code></pre>
+    </div> -->
+    <div v-if="snippet" class="ichika-prose">
+    <ContentRenderer :value="snippet" />
+  </div>
     <!-- <div class="hidden lg:block shrink-0">
       <img
         src="/images/example.png"
