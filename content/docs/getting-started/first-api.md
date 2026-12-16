@@ -38,7 +38,7 @@ export class puppetKey extends IchikaKey {
   }
 
     // Defining the controller
-  private getPuppets(c: ClaireContext): Response {
+  private getPuppets(c: IchikaContext): Response {
     return c.response.json({msg: "Hello Ichika!"});
   }
 }
@@ -50,7 +50,7 @@ export class puppetKey extends IchikaKey {
 import { IchikaValidator } from "ichika";
 import type { ValidationSchema } from "ichika";
 
-export class puppetValidator extends ClaireValidator {
+export class puppetValidator extends IchikaValidator {
   override rules(): ValidationSchema {
     return {
       id: { type: "number", required: true, immutable: true },
@@ -61,4 +61,16 @@ export class puppetValidator extends ClaireValidator {
     };
   }
 }
+```
+
+- The `types/puppets.ts` is a simple TypeScript type.
+
+```ts
+export type Puppet = {
+  id: number;
+  name: string;
+  color: string;
+  species: string;
+  catchphrase: string;
+};
 ```
