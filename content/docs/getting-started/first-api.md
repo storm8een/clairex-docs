@@ -6,7 +6,7 @@ This is a walkthrough to your first Ichika API and what `bun create ichika my-ap
 
 Using the `bun create ichika my-app` command, you will get a scaffolded project, ready to go.
 
-The suggested folder structure is to have:
+The scaffold gives you four source files:
 
 - The `index.ts` file instantiates an Ichika class.
 
@@ -21,10 +21,10 @@ Now we have a running server on port 3000.
 
 **Note:** Ichika constructor accepts no arguments and default port is port 3000.
 
-- The `puppetKey` is one file that has it all (routes and controllers or in one place), it is called IchikaKey instance.
+- The `puppetKey` is a class that extends `IchikaKey`, holding the routes and controllers in one place.
 
 ```ts
-import { IchikaKey, IchikaContext } from "ichika";
+import { IchikaKey, IchikaContext, IchikaException } from "ichika";
 
 export class puppetKey extends IchikaKey {
   constructor() {
@@ -41,6 +41,18 @@ export class puppetKey extends IchikaKey {
   private getPuppets(c: IchikaContext): Response {
     return c.response.json({msg: "Hello Ichika!"});
   }
+
+    private createPuppet(c: IchikaContext): Response {
+    const body: Puppet = c.valid<Puppet>();
+
+    if (puppets.find((p) => p.id === body.id)) {
+      return new IchikaException(400, "Puppet id already exists!").toResponse();
+    }
+
+    puppets.push(body);
+    return c.response.json(puppets, 201);
+  }
+
 }
 ```
 
@@ -63,7 +75,7 @@ export class puppetValidator extends IchikaValidator {
 }
 ```
 
-- The `types/puppets.ts` is a simple TypeScript type.
+- The `types/puppet.ts` is a simple TypeScript type.
 
 ```ts
 export type Puppet = {
