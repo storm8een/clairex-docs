@@ -9,7 +9,7 @@ new Ichika(3000)
   .listen();
 ```
 
-## 4 main principles
+## 4 Main Principles
 
 **Explicit types only.** No inference. You declare types the way you would in Java. This is a deliberate constraint: when the compiler never guesses, you never debug a guess.
 

@@ -1,3 +1,3 @@
-# ichikaX
+# Ichika
 
-Ichika! is a bun, typescript framework, the enforces OOP, and expilicit typing. Instatiate a class once, you get type safety and validation!
+Ichika! Is a bun, TypeScript framework, the enforces OOP, and explicit typing. Instantiate a class once, you get type safety and validation!
