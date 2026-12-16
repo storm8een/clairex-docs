@@ -21,7 +21,7 @@ Now we have a running server on port 3000.
 
 **Note:** Ichika constructor accepts no arguments and default port is port 3000.
 
-- The one file that has it all, is called IchikaKey instance.
+- The `puppetKey` is one file that has it all (routes and controllers or in one place), it is called IchikaKey instance.
 
 ```ts
 import { IchikaKey, IchikaContext } from "ichika";
@@ -40,6 +40,25 @@ export class puppetKey extends IchikaKey {
     // Defining the controller
   private getPuppets(c: ClaireContext): Response {
     return c.response.json({msg: "Hello Ichika!"});
+  }
+}
+```
+
+- The `puppetValidator` is what validates incoming data from outside, it has a ValditionSchema shape that it has to follow.
+
+```ts
+import { IchikaValidator } from "ichika";
+import type { ValidationSchema } from "ichika";
+
+export class puppetValidator extends ClaireValidator {
+  override rules(): ValidationSchema {
+    return {
+      id: { type: "number", required: true, immutable: true },
+      name: { type: "string", required: true, min: 3, max: 50 },
+      color: { type: "string", required: true, min: 3, max: 50 },
+      species: { type: "string", required: true, min: 3, max: 50 },
+      catchphrase: { type: "string", required: true, min: 8, max: 100 },
+    };
   }
 }
 ```
