@@ -30,7 +30,7 @@ const { data: snippet } = await useAsyncData('snippet-server-listen', () =>
           Get Started
         </NuxtLink>
         <a
-          href="https://github.com/yusuf-codes10/ichika"
+          href="https://github.com/storm8een/ichika"
           target="_blank"
           class="px-5 py-2.5 rounded-md border border-border text-foreground text-sm font-medium hover:bg-accent transition-colors"
         >
