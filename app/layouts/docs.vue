@@ -25,7 +25,7 @@ const open = ref<boolean>(false);
     <!-- min-w-0 stops wide code blocks forcing the whole page to scroll sideways -->
     <main class="min-w-0 flex-1">
       <div
-        class="sticky top-13.25 z-20 border-b border-border bg-background px-4 py-2 lg:hidden"
+        class="sticky top-(--navbar-h) z-20 border-b border-border bg-background px-4 py-2 lg:hidden"
       >
         <button
           class="inline-flex items-center gap-2 rounded-md px-2 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-accent"

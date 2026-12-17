@@ -10,5 +10,9 @@ export default defineContentConfig({
         prefix: '/docs',
       },
     }),
+    snippets: defineCollection({
+      type: 'page',
+      source: 'snippets/**/*.md',
+    }),
   },
 })

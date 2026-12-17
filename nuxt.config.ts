@@ -1,7 +1,20 @@
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineNuxtConfig({
-  modules: ["@nuxt/content", "@nuxt/ui"],
+  modules: ["@nuxt/content", "@nuxt/ui", "@pinia/nuxt"],
+  content: {
+    build: {
+      markdown: {
+        highlight: {
+          theme: {
+            light: "rose-pine-dawn",
+            default: "rose-pine-dawn",
+            dark: "rose-pine",
+          },
+        },
+      },
+    },
+  },
   devtools: { enabled: true },
   compatibilityDate: "2024-04-03",
   vite: {

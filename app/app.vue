@@ -2,8 +2,8 @@
 useHead({
   titleTemplate: (title) =>
     title
-      ? `${title} · ClaireX`
-      : "ClaireX",
+      ? `${title} · Ichika`
+      : "Ichika",
 });
 </script>
 

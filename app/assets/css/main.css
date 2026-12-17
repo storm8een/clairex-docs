@@ -1,7 +1,8 @@
 @import "tailwindcss";
+@import "@nuxt/ui";
 @plugin "@tailwindcss/typography";
 
-@custom-variant dark (&:is(.dark *));
+/* @custom-variant dark (&:is(.dark *)); */
 
 @theme {
   --color-background: var(--background);
@@ -20,35 +21,48 @@
   --color-accent-foreground: var(--accent-foreground);
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary-hover: var(--secondary-hover);
 }
 
 :root {
   /* Backgrounds */
-  --background: #F8F6F3; /* Off-white */
-  --foreground: #1F2937; /* Charcoal */
+  --background: #FBF5EC;
+  /* Cream, lightened */
+  --foreground: #2E1A1E;
+  /* Deep maroon-brown */
 
   /* Brand */
-  --primary: #722F37; /* Wine */
-  --primary-foreground: #F8F6F3;
-  --primary-hover: #5E262D;
+  --primary: #742834;
+  /* Maroon */
+  --primary-foreground: #FBF5EC;
+  --primary-hover: #5C1F29;
+
+  /* Secondary: hot pink */
+  --secondary: #DC4C68;
+  --secondary-foreground: #FFFFFF;
+  --secondary-hover: #C93E5A;
 
   /* Surfaces */
-  --card: #FCFBFA;
-  --card-foreground: #1F2937;
-  --muted: #F1ECE8;
-  --muted-foreground: #6B7280;
+  --card: #FFFBF6;
+  --card-foreground: #2E1A1E;
+  --muted: #F3E8DB;
+  --muted-foreground: #7A5C60;
 
   /* Borders & inputs */
-  --border: #DDD6D0;
-  --input: #E8E2DD;
-  --ring: #722F37;
+  --border: #E6D3C8;
+  --input: #EBDDD2;
+  --ring: #DC4C68;
+  /* Hot pink focus ring */
 
   /* Accents */
-  --accent: #EFE4E6;
-  --accent-foreground: #722F37;
+  --accent: #F7DDD8;
+  /* Pale pink tint */
+  --accent-foreground: #742834;
 
   /* Destructive */
-  --destructive: #DC2626;
+  --destructive: #B91C1C;
   --destructive-foreground: #FFFFFF;
 
   /* Typography */
@@ -57,69 +71,83 @@
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
   --radius: 0.5rem;
+  --navbar-h: 5rem;
+
+  /* new glassy colors */
+    --glass-shine: rgb(255 255 255 / 0.75);
+  --glass-rim: rgb(255 255 255 / 0.85);
+  --glass-edge: color-mix(in srgb, var(--secondary) 35%, transparent);
+  --glass-tint-a: color-mix(in srgb, var(--secondary) 14%, transparent);
+  --glass-tint-b: color-mix(in srgb, var(--accent) 70%, transparent);
 }
 
 .dark {
   /* Backgrounds */
-  --background: #121212;
-  --foreground: #F8F6F3;
+  --background: #1C1013;
+  /* Near-black maroon */
+  --foreground: #F8F0E4;
+  /* Cream */
 
-  /* Brand */
-  --primary: #8C3D47; /* Slightly brighter wine */
-  --primary-foreground: #F8F6F3;
-  --primary-hover: #A14B56;
+  /* Brand: lighter maroon so it stays visible on dark */
+  --primary: #B93F5A;
+  --primary-foreground: #F8F0E4;
+  --primary-hover: #CC566F;
+
+  /* Secondary: hot pink */
+  --secondary: #DC4C68;
+  --secondary-foreground: #FFFFFF;
+  --secondary-hover: #E96A82;
 
   /* Surfaces */
-  --card: #1B1B1B;
-  --card-foreground: #F8F6F3;
-  --muted: #252525;
-  --muted-foreground: #A1A1AA;
+  --card: #271519;
+  --card-foreground: #F8F0E4;
+  --muted: #321C21;
+  --muted-foreground: #BFA0A3;
 
   /* Borders & inputs */
-  --border: #343434;
-  --input: #2A2A2A;
-  --ring: #8C3D47;
+  --border: #43262C;
+  --input: #381F25;
+  --ring: #DC4C68;
 
   /* Accents */
-  --accent: #2A1A1D;
-  --accent-foreground: #E8D4D7;
+  --accent: #3A1E25;
+  --accent-foreground: #F0C0B8;
+  /* Pale pink */
 
   /* Destructive */
   --destructive: #EF4444;
   --destructive-foreground: #FFFFFF;
+
+    --glass-shine: rgb(255 255 255 / 0.14);
+  --glass-rim: rgb(255 255 255 / 0.22);
+  --glass-edge: color-mix(in srgb, var(--secondary) 30%, transparent);
+  --glass-tint-a: color-mix(in srgb, var(--secondary) 18%, transparent);
+  --glass-tint-b: color-mix(in srgb, var(--primary) 16%, transparent);
 }
 
 /* Scrollbar - Webkit (Chrome, Safari, Edge) */
-::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--background);
-}
-
 ::-webkit-scrollbar-thumb {
-  background: #722F37;
+  background: var(--primary);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #5E262D;
+  background: var(--secondary);
 }
 
 /* Scrollbar - Firefox */
 * {
   scrollbar-width: thin;
-  scrollbar-color: #722F37 var(--background);
+  scrollbar-color: var(--primary) var(--background);
 }
 
 
+
 /* ═══════════════════════════════════════════════════════
-   ClaireX Docs — Prose Styling
+   Ichika Docs — Prose Styling
    ═══════════════════════════════════════════════════════ */
 
-.claire-prose {
+.ichika-prose {
   color: var(--foreground);
   font-family: var(--font-sans);
   line-height: 1.75;
@@ -128,7 +156,7 @@
 
 /* ─── Headings ─── */
 
-.claire-prose h1 {
+.ichika-prose h1 {
   font-family: var(--font-heading);
   font-size: 2.25rem;
   font-weight: 700;
@@ -137,11 +165,12 @@
   margin-bottom: 1.5rem;
   line-height: 1.2;
   letter-spacing: -0.02em;
-  border-bottom: 2px solid var(--border);
+  border-bottom: 2px solid var(--accent);
+
   padding-bottom: 0.75rem;
 }
 
-.claire-prose h2 {
+.ichika-prose h2 {
   font-family: var(--font-heading);
   font-size: 1.5rem;
   font-weight: 600;
@@ -152,7 +181,7 @@
   letter-spacing: -0.01em;
 }
 
-.claire-prose h3 {
+.ichika-prose h3 {
   font-family: var(--font-heading);
   font-size: 1.25rem;
   font-weight: 600;
@@ -162,7 +191,7 @@
   line-height: 1.4;
 }
 
-.claire-prose h4 {
+.ichika-prose h4 {
   font-family: var(--font-heading);
   font-size: 1.1rem;
   font-weight: 600;
@@ -173,24 +202,24 @@
 
 /* ─── Paragraphs & text ─── */
 
-.claire-prose p {
+.ichika-prose p {
   margin-top: 0;
   margin-bottom: 1.25rem;
   color: var(--foreground);
 }
 
-.claire-prose strong {
+.ichika-prose strong {
   font-weight: 600;
   color: var(--foreground);
 }
 
-.claire-prose em {
+.ichika-prose em {
   font-style: italic;
 }
 
 /* ─── Links ─── */
 
-.claire-prose a {
+.ichika-prose a {
   color: var(--primary);
   font-weight: 500;
   text-decoration: underline;
@@ -199,27 +228,27 @@
   transition: color 0.15s, text-decoration-color 0.15s;
 }
 
-.claire-prose a:hover {
-  color: var(--primary-hover);
-  text-decoration-color: var(--primary);
+.ichika-prose a:hover {
+  color: var(--secondary);
+  text-decoration-color: var(--secondary);
 }
 
 /* ─── Inline code ─── */
 
-.claire-prose :not(pre) > code {
+.ichika-prose :not(pre)>code {
   font-family: var(--font-mono);
   font-size: 0.875em;
   font-weight: 500;
   color: var(--accent-foreground);
   background: var(--accent);
-  padding: 0.2em 0.4em;
-  border-radius: 4px;
-  border: 1px solid var(--border);
+  padding: 0.15em 0.5em;
+  border-radius: 0.6rem;
+  border: 1px solid color-mix(in srgb, var(--secondary) 25%, var(--accent));
 }
 
 /* ─── Code blocks ─── */
 
-.claire-prose pre {
+/* .ichika-prose pre {
   font-family: var(--font-mono);
   font-size: 0.875rem;
   line-height: 1.7;
@@ -232,7 +261,42 @@
   overflow-x: auto;
 }
 
-.claire-prose pre code {
+.ichika-prose pre code {
+  font-family: inherit;
+  font-size: inherit;
+  color: var(--foreground);
+  background: none;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+} */
+
+/* ─── Code blocks ─── */
+
+.ichika-prose pre {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1.7;
+  padding: 2.75rem 1.5rem 1.25rem;
+  margin: 1.75rem 0 2rem;
+  overflow-x: auto;
+  border-radius: 1.75rem;
+  border: 1.5px solid var(--glass-edge);
+  background:
+    radial-gradient(circle at 1.5rem 1.35rem, var(--secondary) 0.3rem, transparent 0.34rem),
+    radial-gradient(circle at 2.5rem 1.35rem, var(--primary) 0.3rem, transparent 0.34rem),
+    radial-gradient(circle at 3.5rem 1.35rem, #F0C0B8 0.3rem, transparent 0.34rem),
+    radial-gradient(ellipse 80% 45% at 25% 0%, var(--glass-shine), transparent 70%),
+    linear-gradient(160deg, var(--glass-tint-b) 0%, var(--glass-tint-a) 100%);
+  -webkit-backdrop-filter: blur(14px) saturate(1.5);
+  backdrop-filter: blur(14px) saturate(1.5);
+  box-shadow:
+    inset 0 2px 3px var(--glass-rim),
+    inset 0 -14px 22px -12px var(--glass-edge),
+    inset 0 0 0 1px rgb(255 255 255 / 0.06);
+}
+
+.ichika-prose pre code {
   font-family: inherit;
   font-size: inherit;
   color: var(--foreground);
@@ -244,32 +308,32 @@
 
 /* ─── Lists ─── */
 
-.claire-prose ul {
+.ichika-prose ul {
   list-style-type: disc;
   padding-left: 1.5rem;
   margin-top: 0.75rem;
   margin-bottom: 1.25rem;
 }
 
-.claire-prose ol {
+.ichika-prose ol {
   list-style-type: decimal;
   padding-left: 1.5rem;
   margin-top: 0.75rem;
   margin-bottom: 1.25rem;
 }
 
-.claire-prose li {
+.ichika-prose li {
   margin-bottom: 0.5rem;
   color: var(--foreground);
 }
 
-.claire-prose li::marker {
-  color: var(--primary);
+.ichika-prose li::marker {
+  color: var(--foreground);
 }
 
 /* ─── Tables ─── */
 
-.claire-prose table {
+.ichika-prose table {
   width: 100%;
   border-collapse: collapse;
   margin-top: 1.5rem;
@@ -277,7 +341,7 @@
   font-size: 0.875rem;
 }
 
-.claire-prose th {
+.ichika-prose th {
   font-family: var(--font-heading);
   font-weight: 600;
   text-align: left;
@@ -287,27 +351,28 @@
   border-bottom: 2px solid var(--border);
 }
 
-.claire-prose td {
+.ichika-prose td {
   padding: 0.75rem 1rem;
   border-bottom: 1px solid var(--border);
   color: var(--foreground);
 }
 
-.claire-prose tr:last-child td {
+.ichika-prose tr:last-child td {
   border-bottom: none;
 }
 
 /* ─── Blockquotes ─── */
 
-.claire-prose blockquote {
-  border-left: 3px solid var(--primary);
+.ichika-prose blockquote {
+  border-left: 3px solid var(--secondary);
+
   background: var(--muted);
   padding: 1rem 1.25rem;
   margin: 1.5rem 0;
   border-radius: 0 var(--radius) var(--radius) 0;
 }
 
-.claire-prose blockquote p {
+.ichika-prose blockquote p {
   color: var(--muted-foreground);
   margin-bottom: 0;
   font-style: italic;
@@ -315,31 +380,14 @@
 
 /* ─── Horizontal rules ─── */
 
-.claire-prose hr {
+.ichika-prose hr {
   border: none;
   border-top: 1px solid var(--border);
   margin: 2.5rem 0;
 }
 
 /* ─── Dark mode overrides ─── */
-
-.dark .claire-prose pre {
-  background: var(--card);
-  border-color: var(--border);
-}
-
-.dark .claire-prose :not(pre) > code {
-  background: var(--accent);
-  border-color: var(--border);
-  color: var(--accent-foreground);
-}
-
-.dark .claire-prose blockquote {
-  background: var(--muted);
-  border-left-color: var(--primary);
-}
-
-.dark .claire-prose th {
+.dark .ichika-prose th {
   background: var(--muted);
 }
 
@@ -347,32 +395,32 @@
 /* ─── Small screens ─── */
 
 @media (max-width: 640px) {
-  .claire-prose {
+  .ichika-prose {
     font-size: 0.9375rem;
   }
 
-  .claire-prose h1 {
+  .ichika-prose h1 {
     font-size: 1.75rem;
     margin-bottom: 1.25rem;
   }
 
-  .claire-prose h2 {
+  .ichika-prose h2 {
     font-size: 1.3125rem;
     margin-top: 2rem;
   }
 
-  .claire-prose h3 {
+  .ichika-prose h3 {
     font-size: 1.125rem;
     margin-top: 1.5rem;
   }
 
-  .claire-prose pre {
-    padding: 1rem;
+  .ichika-prose pre {
+    padding: 2.5rem 1rem 1rem;
     font-size: 0.8125rem;
   }
 
   /* Tables scroll on their own instead of widening the page */
-  .claire-prose table {
+  .ichika-prose table {
     display: block;
     overflow-x: auto;
     white-space: nowrap;

@@ -15,7 +15,7 @@ const { data: doc } = await useAsyncData(`doc-${path}`, () =>
     <ContentRenderer
       v-if="doc"
       :value="doc"
-      class="claire-prose"
+      class="ichika-prose"
     />
   </div>
 </template>
